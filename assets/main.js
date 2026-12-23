@@ -66,7 +66,7 @@ const CONTACT_EMAIL = "info@kmrglobal.co.uk";
     var ok = true, firstBad = null;
     form.querySelectorAll('[required]').forEach(function (el) {
       if (!el.value.trim()) {
-        el.style.borderColor = '#7FB0A8';
+        el.style.borderColor = '#209DD2';
         if (!firstBad) firstBad = el;
         ok = false;
       } else { el.style.borderColor = ''; }
